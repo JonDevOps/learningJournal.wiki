@@ -2,11 +2,11 @@ stdin - The standard input device, also referred to as stdin , is the device fro
 
 CS Terms (examples in js)
 
-class - a class is a collection of variables and functions called methods. A program is a collection of classes. Here is how to declare a javascript class 
-
 variable - 
 
 function - 
+
+class - a class is a collection of variables and functions called methods. A program is a collection of classes. Here is how to declare a javascript class 
 
 method - 
 
