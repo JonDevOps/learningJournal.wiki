@@ -2,7 +2,8 @@ stdin - The standard input device, also referred to as stdin , is the device fro
 
 CS Terms (examples in js)
 
-variable - 
+variable -  A variable is a named reference to a value. That way an unpredictable value can be accessed through a predetermined name. 
+   Var: declares a variable, optionally initializing it to a value.
 
 function - 
 
