@@ -1,4 +1,10 @@
-stdin - The standard input device, also referred to as stdin , is the device from which input to the system is taken. 
+3 standard streams (source - https://en.wikipedia.org/wiki/Standard_streams)
+input stream
+stdin - The standard input device, also referred to as stdin , is the device from which input to the system is taken. (ex. keyboard, mouse, files, etc.)
+
+output streams
+stdout -
+stderr - 
 
 CS Terms (examples in js)
 
