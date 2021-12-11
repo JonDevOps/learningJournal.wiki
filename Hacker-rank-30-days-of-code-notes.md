@@ -8,7 +8,7 @@ output streams
 
 stdout - Text output from the command to the shell is delivered via the stdout (standard out) stream. Not all programs generate output. For example, the file rename command (variously called mv, move, or ren) is silent on success. (ex. terminal, monitor, etc.)
 
-stderr -  Error messages from the command are sent through the stderr (standard error) stream
+stderr -  Error messages from the command are sent through the stderr (standard error) stream. Standard error is another output stream typically used by programs to output error messages or diagnostics. It is a stream independent of standard output and can be redirected separately.
 
 CS Terms (examples in js)
 
