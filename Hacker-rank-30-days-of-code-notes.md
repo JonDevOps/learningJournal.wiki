@@ -1,4 +1,6 @@
-3 standard streams (source - https://en.wikipedia.org/wiki/Standard_streams)
+Day 0
+
+3 standard streams (sources - https://en.wikipedia.org/wiki/Standard_streams, https://www.howtogeek.com/435903/what-are-stdin-stdout-and-stderr-on-linux/, https://www.hackerrank.com/challenges/30-hello-world/tutorial)
 
 input stream
 
