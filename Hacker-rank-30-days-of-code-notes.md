@@ -1,9 +1,13 @@
 3 standard streams (source - https://en.wikipedia.org/wiki/Standard_streams)
+
 input stream
+
 stdin - The standard input device, also referred to as stdin , is the device from which input to the system is taken. (ex. keyboard, files, etc.)
 
 output streams
+
 stdout - Text output from the command to the shell is delivered via the stdout (standard out) stream. Not all programs generate output. For example, the file rename command (variously called mv, move, or ren) is silent on success. (ex. terminal, monitor, etc.)
+
 stderr -  Error messages from the command are sent through the stderr (standard error) stream
 
 CS Terms (examples in js)
