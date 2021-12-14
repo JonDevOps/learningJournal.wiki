@@ -22,6 +22,47 @@ function -
 
 class - a class is a collection of variables and functions called methods. A program is a collection of classes. Here is how to declare a javascript class 
 
+// Let's make a function that will accept parameters for our vehicle
+function Car(maker, model, color, tireSize) {
+// Now we will set the paramaters equal to the different attributes of the car
+    this.maker = maker;
+    this.model = model;
+    this.color = color;
+    this.tireSize = tireSize;
+// Next we'll make a method that will give a dynamic description of our car
+    this.description = function() {
+
+        return "My car is a " + color + " " + maker + " " + model + " with " + tireSize + " inch tires."
+
+    }
+
+}
+// Now let's make a new car. I want the car to have these attributes:
+let car1 = new Car("Kia", "Soul", "white", 15);
+// Now we can print the description of out new vehicle to the console
+console.log(car1.description());
+
+// OUTPUT: My car is a white Kia Soul with 15 inch tires.
+
+constructor - function Bird() {
+  this.name = "Albert";
+  this.color = "blue";
+  this.numLegs = 2;
+}
+/*
+This constructor defines a Bird object with properties name, color, and
+numLegs set to Albert, blue, and 2, respectively.
+Constructors follow a few conventions:
+-Constructors are defined with a capitalized name to distinguish them from
+other functions that are not constructors.
+
+-Constructors use the keyword this to set properties of the object they will
+create. Inside the constructor, this refers to the new object it will create.
+
+-Constructors define properties and behaviors instead of returning a value as
+other functions might.
+*/
+
 method - 
 
 object - 
